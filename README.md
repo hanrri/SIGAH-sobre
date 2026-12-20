@@ -3,14 +3,27 @@
 **Um painel acadêmico para estudantes da UFPI.** O SIGAH busca seus dados no SIGAA (turmas, notas, faltas, provas, entregas e biblioteca) e mostra o que importa numa tela só, que funciona bem no computador e no celular.
 
 <p align="center">
-  <img src="img/tutorial/02-hoje.png" alt="Tela inicial do SIGAH no computador" width="68%">
-  &nbsp;
-  <img src="img/tutorial/14-celular-hoje.png" alt="Tela inicial do SIGAH no celular" width="22%">
+  <img src="img/tutorial/14-celular-hoje.png" alt="Tela inicial do SIGAH no celular" width="32%">
+  &nbsp;&nbsp;
+  <img src="img/tutorial/15-celular-entregas.png" alt="Provas e entregas no celular" width="32%">
 </p>
 
 > Projeto independente, **sem vínculo oficial com a UFPI ou com a STI**. As imagens usam um aluno e um curso inventados.
 
 **Quer ver como usar?** Veja o [tutorial com as telas](TUTORIAL.md).
+
+---
+
+## Feito também para o celular
+
+O SIGAH foi projetado para o celular desde o começo, além do computador:
+
+- **barra de navegação embaixo**, ao alcance do polegar;
+- **painéis que sobem de baixo**, como num app;
+- **botões e campos do tamanho do dedo**;
+- **dá para instalar como app**: no navegador do celular, é só usar "Adicionar à tela inicial".
+
+Ver as aulas do dia, conferir uma nota ou checar quantas faltas ainda pode ter leva poucos toques.
 
 ---
 
