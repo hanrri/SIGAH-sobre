@@ -38,7 +38,7 @@ Ver as aulas do dia, conferir uma nota ou checar quantas faltas ainda pode ter l
 | **Faltas** | Quanto você já faltou em cada matéria e quanto ainda pode faltar. |
 | **Biblioteca** | Os livros emprestados, os prazos e a renovação. |
 | **Planejar** | Monta os próximos semestres com as turmas oferecidas, conferindo pré-requisitos e choques de horário. Dá para comparar caminhos diferentes e ver o fluxograma do curso. |
-| **Agenda** | Um link para assinar no Google Agenda ou no calendário do iPhone, com aulas, provas e entregas. |
+| **Agenda** | Aulas, provas e entregas no seu calendário: por um link para assinar (Google Agenda, iPhone, Outlook) ou enviando direto para o Google Agenda, com uma cor por matéria e provas em vermelho. |
 
 ---
 
@@ -76,6 +76,7 @@ Ver as aulas do dia, conferir uma nota ou checar quantas faltas ainda pode ter l
 - Proteção contra CSRF e cabeçalhos de segurança (CSP, HSTS, `X-Frame-Options`).
 - Limite de tentativas de login e acesso só por convite de uso único.
 - Link da agenda com código aleatório: o servidor guarda só o hash dele.
+- Envio ao Google Agenda com a permissão mais restrita que existe (só as agendas que o próprio SIGAH cria), sem guardar a autorização: ela é devolvida ao Google no fim de cada envio.
 - Logs sem nome, matrícula, notas ou faltas.
 - Backup diário criptografado.
 - Motor de imagens com limites de tamanho e de memória para arquivos enviados.
@@ -86,8 +87,8 @@ Ver as aulas do dia, conferir uma nota ou checar quantas faltas ainda pode ter l
 
 - **A senha do SIGAA não é gravada** em lugar nenhum: nem em arquivo, nem em banco de dados, nem em log. Ela fica só na memória do servidor por algumas horas e depois é esquecida.
 - **Os dados de cada pessoa ficam separados**, cada conta com o próprio banco, e o app nunca mostra os dados de uma conta para outra. Quem administra o servidor tem acesso técnico a eles, como em qualquer serviço on-line.
-- **Faltas e notas não vão para a agenda** compartilhada por link.
-- **Você pode apagar tudo** da sua conta a qualquer momento, pelo próprio SIGAH.
+- **Faltas e notas não vão para a agenda**, nem pelo link nem pelo envio ao Google.
+- **Você pode apagar tudo** da sua conta a qualquer momento, pelo próprio SIGAH. Contas sem uso por 180 dias são apagadas sozinhas.
 - O SIGAH só consulta o SIGAA quando você pede, para não sobrecarregar o sistema da universidade.
 
 ---

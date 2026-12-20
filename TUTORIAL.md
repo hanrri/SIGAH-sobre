@@ -162,7 +162,15 @@ A turma e a vaga **não estão garantidas**: confirme tudo no SIGAA na hora da m
 
 <img src="img/tutorial/12-agenda-link.png" alt="Configurações, agenda no seu calendário" width="90%">
 
-Coloca suas aulas, provas e entregas no Google Agenda ou no calendário do celular.
+Coloca suas aulas, provas e entregas no Google Agenda ou no calendário do celular. Há dois jeitos; **use um só**, senão tudo aparece duas vezes.
+
+| | Link | Enviar para o Google Agenda |
+| --- | --- | --- |
+| Funciona com | Google Agenda, iPhone, Outlook | Só Google Agenda |
+| Atualiza | Sozinho, no ritmo do Google (pode levar horas) | Quando você toca no botão de novo |
+| Cores | Uma só | Uma por matéria, provas em vermelho, feitas em cinza |
+
+### Pelo link
 
 1. Vá em **Configurações → Agenda no seu calendário** e toque em **Gerar link**. **Copie o link na hora**: por segurança, ele só aparece dessa vez. Se perder, toque em **Trocar link** para gerar outro.
 2. Assine o link no seu calendário:
@@ -178,6 +186,19 @@ Coloca suas aulas, provas e entregas no Google Agenda ou no calendário do celul
 - Faltas e notas **não** vão para a agenda.
 - **Trate o link como senha:** quem tiver o link vê sua agenda. Se ele vazar, toque em **Trocar link**: o antigo para de funcionar na hora, e você assina o novo. **Desligar link** tira a agenda do ar.
 
+### Enviando direto para o Google Agenda
+
+1. Em **Configurações → Agenda no seu calendário**, toque em **Enviar para o Google Agenda**.
+2. Escolha a sua conta Google e toque em **Permitir**. O Google mostra que o SIGAH só poderá mexer nas agendas que ele mesmo criar.
+3. Você volta ao SIGAH, que avisa quando terminar. No Google Agenda aparece a agenda **"SIGAH"**.
+
+**Bom saber:**
+
+- **Para atualizar, toque no botão de novo.** O SIGAH cria o que é novo, atualiza o que mudou e apaga o que sumiu (inclusive o que você apagou no SIGAH). Se nada mudou, ele avisa que já estava em dia.
+- **O SIGAH não guarda a permissão:** ela é usada só durante o envio e devolvida no fim. Por isso o Google pergunta de novo a cada envio.
+- Ele **não vê nem mexe nas suas outras agendas**. Faltas e notas não vão.
+- Para tirar tudo do Google, apague a agenda "SIGAH" lá. Apagar a conta no SIGAH **não** apaga essa agenda.
+
 ---
 
 ## 10. Perfil e sair
@@ -186,9 +207,10 @@ Coloca suas aulas, provas e entregas no Google Agenda ou no calendário do celul
 
 Seu nome, curso, IRA, matrícula e situação, como estão no SIGAA.
 
-**Sair e apagar dados locais** faz mais do que sair: **apaga do servidor tudo da sua conta** (notas, faltas, entregas, as que você cadastrou, materiais e planos). Para voltar, é só entrar de novo e sincronizar, mas o que você cadastrou à mão não volta.
+- **Sair** encerra a sessão só naquele aparelho. Seus dados continuam guardados: é só entrar de novo.
+- **Apagar minha conta** apaga do servidor **tudo** da sua conta (notas, faltas, entregas, as que você cadastrou, materiais e planos), depois de pedir confirmação. Para voltar, é só entrar de novo e sincronizar, mas o que você cadastrou à mão não volta.
 
-Se a ideia é só parar de usar num aparelho, basta fechar a página. **Privacidade e seus dados** explica o que o SIGAH guarda.
+Contas sem uso por mais de 180 dias são apagadas sozinhas. **Privacidade e seus dados** explica o que o SIGAH guarda.
 
 ---
 
@@ -215,6 +237,9 @@ Toque em **Sincronizar**. O SIGAH só busca no SIGAA quando você pede.
 
 **Uma matéria aparece num período do planejador e não em outro.**
 Provavelmente é pré-requisito: veja [Matérias com pré-requisito pendente](#8-planejar).
+
+**Enviei para o Google Agenda e tudo apareceu duas vezes.**
+Você provavelmente também assinou o link. Fique com um só: tire a agenda assinada no Google ou desligue o link.
 
 **O SIGAH substitui o SIGAA?**
 Não. Ele é um projeto independente, sem vínculo oficial com a UFPI. Para matrícula, documentos e qualquer coisa oficial, use o SIGAA.
