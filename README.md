@@ -57,15 +57,9 @@ Ver as aulas do dia, conferir uma nota ou checar quantas faltas ainda pode ter l
 
 ### Arquitetura
 
-```mermaid
-flowchart LR
-    U["Celular ou computador<br>(PWA)"] -->|HTTPS| API["API<br>FastAPI"]
-    API --> DB[("SQLite<br>um banco por conta")]
-    API --> FILA["Fila de navegadores<br>Playwright + Chromium"]
-    FILA -->|"só quando a pessoa pede"| SIGAA["SIGAA"]
-    API --> PDI["Motor de imagens<br>C++17"]
-    API --> ICS["Agenda por link<br>(.ics)"]
-```
+<p align="center">
+  <img src="img/arquitetura.png" alt="Diagrama: o celular ou computador fala por HTTPS com a API em FastAPI, que usa o SQLite (um banco por conta), a fila de navegadores Playwright (que acessa o SIGAA só quando a pessoa pede), o motor de imagens em C++17 e a agenda por link" width="100%">
+</p>
 
 ### Decisões de projeto
 
